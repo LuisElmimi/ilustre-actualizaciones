@@ -1,0 +1,4 @@
+{
+ "datos": "{\"v\":1,\"app\":\"star\",\"canales\":{\"estable\":{\"version\":\"2.2.0\",\"fecha\":\"2026-12-23T20:44:14.860Z\",\"nivel\":\"normal\",\"notas\":{\"es\":[\"Actualizaciones automáticas: el programa te avisa cuando hay una versión nueva y se actualiza con dos clics.\"]},\"paquete\":{\"url\":\"https://github.com/LuisElmimi/ilustre-actualizaciones/releases/download/star-2.2.0/star-2.2.0.ilu\",\"bytes\":116090134},\"instalador\":{\"bytes\":116090102,\"sha256\":\"eb7d6282a618d0837d9677462cd0f9802edcd7b959d6a7d53f0cbe2034081fe5\"}}},\"anteriores\":[],\"maxima\":\"2.2.0\",\"fecha\":\"2026-12-23T20:44:14.861Z\",\"n\":1}",
+ "firma": "aEEQEZmRP+TYHToQYQtQPAglhTbJ+rKY3u781UstwxpdfdSDmOslUbMh7YLjRGYfL07K14DjHoEbTeRRooLsBA=="
+}
