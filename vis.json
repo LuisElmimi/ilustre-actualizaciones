@@ -1,0 +1,4 @@
+{
+ "datos": "{\"v\":1,\"app\":\"vis\",\"canales\":{\"estable\":{\"version\":\"2.2.0\",\"fecha\":\"2026-12-23T20:43:04.652Z\",\"nivel\":\"normal\",\"notas\":{\"es\":[\"Actualizaciones automáticas: el programa te avisa cuando hay una versión nueva y se actualiza con dos clics.\"],\"en\":[\"Automatic updates: the app tells you when there is a new version and updates in two clicks.\"]},\"paquete\":{\"url\":\"https://github.com/LuisElmimi/ilustre-actualizaciones/releases/download/vis-2.2.0/vis-2.2.0.ilu\",\"bytes\":121623491},\"instalador\":{\"bytes\":121623459,\"sha256\":\"ec9d5b02e5143abb341a24060d13a096738226150d8df6111dc0cd4907a4c268\"}}},\"anteriores\":[],\"maxima\":\"2.2.0\",\"fecha\":\"2026-12-23T20:43:04.653Z\",\"n\":1}",
+ "firma": "92g9Iols+BkjvEFYPnecOXRgghLxabZ2QUrGPuk6PlfEfXzmJ7UskjB5p8uKGgkxd61HTpg7282cm6otkOVYAw=="
+}
